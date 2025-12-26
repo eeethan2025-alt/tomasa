@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tomasa – Cocina de autor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tomasa: cocina de autor elegante. Platos de alta calidad, contacto, horarios, ubicación y mapa.">
+  
+  <!-- Google Fonts: Playfair Display (elegante) + Lato (legible) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome para íconos prolijos de redes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Encabezado con logo centrado -->
+  <header class="header">
+    <div class="brand">
+      <img src="img/images.jfif" alt="Logo Tomasa" class="logo">
+      <h1 class="site-title">Tomasa</h1>
+      <p class="site-subtitle">Cocina de autor</p>
+    </div>
+    <nav class="nav">
+      <a href="#platos">Platos</a>
+      <a href="#sobre">Sobre Tomasa</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Elegancia, sabor y carácter</h2>
+      <p>Una experiencia de cocina de autor con ingredientes de estación y técnica impecable. Bienvenido a Tomasa.</p>
+      <a class="btn btn-primary" href="#platos">Ver nuestra selección</a>
+    </div>
+  </section>
+
+  <!-- Sección de platos (dinámica desde JS) -->
+  <section id="platos" class="platos">
+    <div class="section-head">
+      <h3>Nuestros platos</h3>
+      <p>Cuatro propuestas destacadas, escalables a más opciones cuando quieras.</p>
+    </div>
+    <div class="grid" id="platosGrid">
+      <!-- Tarjetas generadas por script.js -->
+    </div>
+  </section>
+
+  <!-- Sobre el local -->
+  <section id="sobre" class="sobre">
+    <div class="content">
+      <h3>Sobre Tomasa</h3>
+      <p>
+        En Tomasa honramos los sabores auténticos con un enfoque contemporáneo. Nuestra cocina de autor combina técnica, sensibilidad y productos locales para lograr platos memorables, servidos en un ambiente cálido y elegante.
+      </p>
+      <div class="info-cards">
+        <div class="info-card">
+          <h4>Horarios</h4>
+          <ul>
+            <li><strong>Martes a Viernes:</strong> 19:00 – 23:30</li>
+            <li><strong>Sábado:</strong> 12:30 – 15:30 / 19:00 – 23:30</li>
+            <li><strong>Domingo:</strong> 12:30 – 15:30</li>
+            <li><strong>Lunes:</strong> Cerrado</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h4>Ubicación</h4>
+          <p>Ciudad de la Costa, Canelones, Uruguay</p>
+          <p><em>Reservas recomendadas.</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto y redes -->
+  <section id="contacto" class="contacto">
+    <div class="section-head">
+      <h3>Contacto</h3>
+      <p>Escribinos o seguinos en redes para conocer novedades y experiencias.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h4>Reservas y consultas</h4>
+        <p><strong>Teléfono/WhatsApp:</strong> +598 91 234 567</p>
+        <p><strong>Email:</strong> reservas@tomasa.uy</p>
+        <div class="social">
+          <a class="social-btn whatsapp" href="https://wa.me/59891234567" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a class="social-btn facebook" href="https://facebook.com/TU_URL" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a class="social-btn instagram" href="https://instagram.com/TU_URL" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h4>Dirección</h4>
+        <p>Av. Ejemplo 1234, Ciudad de la Costa</p>
+        <p><strong>Atención:</strong> cordial y profesional, con cupos limitados.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ubicación con mapa -->
+  <section id="ubicacion" class="ubicacion">
+    <div class="section-head">
+      <h3>Cómo llegar</h3>
+      <p>Encontranos fácilmente. Estacionamiento cercano y acceso cómodo.</p>
+    </div>
+    <div class="map-wrap">
+      <!-- Reemplazá el src por tu ubicación precisa desde Google Maps > Compartir > Insertar mapa -->
+      <iframe 
+        class="map"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10638.407124140261!2d-56.036!3d-34.862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a02987f0b00001%3A0x0000000000000000!2sCiudad%20de%20la%20Costa!5e0!3m2!1ses-419!2sUY!4v0000000000000"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Tomasa – Cocina de autor. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

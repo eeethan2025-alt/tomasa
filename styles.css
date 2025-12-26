@@ -1,0 +1,330 @@
+:root {
+  /* Paleta principal: amarillos claros y rojos elegantes */
+  --bg: #f3e126;             /* amarillo muy claro de fondo */
+  --bg-contrast: #f3e126;    /* variante para secciones */
+  --primary: #c62828;        /* rojo profundo elegante */
+  --primary-700: #8e1919;    /* rojo más oscuro para hover */
+  --accent: #f3e126;         /* amarillo cálido/acento */
+  --text: #c62828;           /* texto principal */
+  --muted: #6f6f6f;          /* texto secundario */
+  --card: #ffffff;           /* tarjeta blanca */
+  --border: #f0e6d2;         /* borde suave */
+  --shadow: 0 10px 20px rgba(0,0,0,0.07);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: 'Lato', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  padding: 24px 20px 12px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  background: linear-gradient(to bottom, #fff, var(--bg));
+  z-index: 50;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand .logo {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.site-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 28px;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.site-subtitle {
+  margin: 4px 0 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 999px;
+  transition: all .2s ease;
+  border: 1px solid transparent;
+}
+
+.nav a:hover {
+  color: var(--primary);
+  border-color: var(--border);
+  background: #fff;
+}
+
+/* Hero */
+.hero {
+  background: radial-gradient(1200px 600px at 20% 0%, #fff, var(--bg-contrast));
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0 auto 18px;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: var(--shadow);
+}
+
+.btn-primary:hover {
+  background: var(--primary-700);
+  transform: translateY(-2px);
+}
+
+/* Sección común */
+.section-head {
+  text-align: center;
+  padding: 30px 20px 10px;
+}
+
+.section-head h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  margin: 0 0 6px;
+}
+
+.section-head p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Platos */
+.platos {
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 28px rgba(0,0,0,0.08);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #f7f3e8;
+}
+
+.card-body {
+  padding: 14px;
+}
+
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.card-desc {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text);
+}
+
+.badge {
+  background: var(--accent);
+  color: #6b3b00;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* Sobre */
+.sobre {
+  background: var(--bg-contrast);
+  padding: 40px 20px;
+}
+
+.sobre .content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.info-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+.info-card h4 {
+  font-family: 'Playfair Display', serif;
+  margin: 0 0 8px;
+}
+
+/* Contacto */
+.contacto {
+  padding: 40px 20px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+.social {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.social-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease, opacity .2s ease;
+  box-shadow: var(--shadow);
+}
+
+.social-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.social-btn.whatsapp { background: #25D366; }
+.social-btn.facebook  { background: #1877F2; }
+.social-btn.instagram { background: linear-gradient(45deg, #fd1d1d, #fcb045 65%, #833ab4); }
+
+/* Ubicación */
+.ubicacion {
+  background: var(--bg-contrast);
+  padding: 40px 20px 60px;
+}
+
+.map-wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.map {
+  display: block;
+  width: 100%;
+  height: 420px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+  .info-cards, .contact-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .hero { padding: 44px 18px; }
+  .map { height: 360px; }
+}
+
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr; }
+  .site-title { font-size: 24px; }
+  .hero h2 { font-size: 26px; }
+  .map { height: 300px; }
+}
